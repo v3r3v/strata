@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T04:29:48.001Z",
+  "title": "Strata design system",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0515 281.6)", "oklch(26% 0.0515 281.6)", "oklch(38% 0.0515 281.6)", "oklch(49% 0.0515 281.6)", "oklch(61% 0.0515 281.6)", "oklch(72% 0.0515 281.6)", "oklch(84% 0.0515 281.6)", "oklch(95% 0.0515 281.6)"]
+      },
+      "secondary": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0405 266.4)", "oklch(26% 0.0405 266.4)", "oklch(38% 0.0405 266.4)", "oklch(49% 0.0405 266.4)", "oklch(61% 0.0405 266.4)", "oklch(72% 0.0405 266.4)", "oklch(84% 0.0405 266.4)", "oklch(95% 0.0405 266.4)"]
+      },
+      "muted": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.038 266.6)", "oklch(26% 0.038 266.6)", "oklch(38% 0.038 266.6)", "oklch(49% 0.038 266.6)", "oklch(61% 0.038 266.6)", "oklch(72% 0.038 266.6)", "oklch(84% 0.038 266.6)", "oklch(95% 0.038 266.6)"]
+      },
+      "edge": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0164 278.5)", "oklch(26% 0.0164 278.5)", "oklch(38% 0.0164 278.5)", "oklch(49% 0.0164 278.5)", "oklch(61% 0.0164 278.5)", "oklch(72% 0.0164 278.5)", "oklch(84% 0.0164 278.5)", "oklch(95% 0.0164 278.5)"]
+      },
+      "line": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0108 280.5)", "oklch(26% 0.0108 280.5)", "oklch(38% 0.0108 280.5)", "oklch(49% 0.0108 280.5)", "oklch(61% 0.0108 280.5)", "oklch(72% 0.0108 280.5)", "oklch(84% 0.0108 280.5)", "oklch(95% 0.0108 280.5)"]
+      },
+      "soft": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.008 286.3)", "oklch(26% 0.008 286.3)", "oklch(38% 0.008 286.3)", "oklch(49% 0.008 286.3)", "oklch(61% 0.008 286.3)", "oklch(72% 0.008 286.3)", "oklch(84% 0.008 286.3)", "oklch(95% 0.008 286.3)"]
+      },
+      "accent": {
+        "role": "primary",
+        "tonalRamp": ["oklch(15% 0.2333 284)", "oklch(26% 0.2333 284)", "oklch(38% 0.2333 284)", "oklch(49% 0.2333 284)", "oklch(61% 0.2333 284)", "oklch(72% 0.2333 284)", "oklch(84% 0.2333 284)", "oklch(95% 0.2333 284)"]
+      },
+      "action": {
+        "role": "primary",
+        "tonalRamp": ["oklch(15% 0.2283 282.8)", "oklch(26% 0.2283 282.8)", "oklch(38% 0.2283 282.8)", "oklch(49% 0.2283 282.8)", "oklch(61% 0.2283 282.8)", "oklch(72% 0.2283 282.8)", "oklch(84% 0.2283 282.8)", "oklch(95% 0.2283 282.8)"]
+      },
+      "tint": {
+        "role": "primary",
+        "tonalRamp": ["oklch(15% 0.0257 295.6)", "oklch(26% 0.0257 295.6)", "oklch(38% 0.0257 295.6)", "oklch(49% 0.0257 295.6)", "oklch(61% 0.0257 295.6)", "oklch(72% 0.0257 295.6)", "oklch(84% 0.0257 295.6)", "oklch(95% 0.0257 295.6)"]
+      },
+      "danger": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1702 22.1)", "oklch(26% 0.1702 22.1)", "oklch(38% 0.1702 22.1)", "oklch(49% 0.1702 22.1)", "oklch(61% 0.1702 22.1)", "oklch(72% 0.1702 22.1)", "oklch(84% 0.1702 22.1)", "oklch(95% 0.1702 22.1)"]
+      },
+      "surface": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+      },
+      "focus": {
+        "role": "primary",
+        "tonalRamp": ["oklch(15% 0.1995 286.2)", "oklch(26% 0.1995 286.2)", "oklch(38% 0.1995 286.2)", "oklch(49% 0.1995 286.2)", "oklch(61% 0.1995 286.2)", "oklch(72% 0.1995 286.2)", "oklch(84% 0.1995 286.2)", "oklch(95% 0.1995 286.2)"]
+      },
+      "company-symbol": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.0408 265.6)", "oklch(26% 0.0408 265.6)", "oklch(38% 0.0408 265.6)", "oklch(49% 0.0408 265.6)", "oklch(61% 0.0408 265.6)", "oklch(72% 0.0408 265.6)", "oklch(84% 0.0408 265.6)", "oklch(95% 0.0408 265.6)"]
+      },
+      "company": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.0509 264.5)", "oklch(26% 0.0509 264.5)", "oklch(38% 0.0509 264.5)", "oklch(49% 0.0509 264.5)", "oklch(61% 0.0509 264.5)", "oklch(72% 0.0509 264.5)", "oklch(84% 0.0509 264.5)", "oklch(95% 0.0509 264.5)"]
+      },
+      "company-wash": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.0074 260.7)", "oklch(26% 0.0074 260.7)", "oklch(38% 0.0074 260.7)", "oklch(49% 0.0074 260.7)", "oklch(61% 0.0074 260.7)", "oklch(72% 0.0074 260.7)", "oklch(84% 0.0074 260.7)", "oklch(95% 0.0074 260.7)"]
+      },
+      "department-symbol": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1617 261.9)", "oklch(26% 0.1617 261.9)", "oklch(38% 0.1617 261.9)", "oklch(49% 0.1617 261.9)", "oklch(61% 0.1617 261.9)", "oklch(72% 0.1617 261.9)", "oklch(84% 0.1617 261.9)", "oklch(95% 0.1617 261.9)"]
+      },
+      "department": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.161 260.3)", "oklch(26% 0.161 260.3)", "oklch(38% 0.161 260.3)", "oklch(49% 0.161 260.3)", "oklch(61% 0.161 260.3)", "oklch(72% 0.161 260.3)", "oklch(84% 0.161 260.3)", "oklch(95% 0.161 260.3)"]
+      },
+      "department-wash": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.0165 259.4)", "oklch(26% 0.0165 259.4)", "oklch(38% 0.0165 259.4)", "oklch(49% 0.0165 259.4)", "oklch(61% 0.0165 259.4)", "oklch(72% 0.0165 259.4)", "oklch(84% 0.0165 259.4)", "oklch(95% 0.0165 259.4)"]
+      },
+      "area-symbol": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1046 180.6)", "oklch(26% 0.1046 180.6)", "oklch(38% 0.1046 180.6)", "oklch(49% 0.1046 180.6)", "oklch(61% 0.1046 180.6)", "oklch(72% 0.1046 180.6)", "oklch(84% 0.1046 180.6)", "oklch(95% 0.1046 180.6)"]
+      },
+      "area": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.0926 178)", "oklch(26% 0.0926 178)", "oklch(38% 0.0926 178)", "oklch(49% 0.0926 178)", "oklch(61% 0.0926 178)", "oklch(72% 0.0926 178)", "oklch(84% 0.0926 178)", "oklch(95% 0.0926 178)"]
+      },
+      "area-wash": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.022 179.2)", "oklch(26% 0.022 179.2)", "oklch(38% 0.022 179.2)", "oklch(49% 0.022 179.2)", "oklch(61% 0.022 179.2)", "oklch(72% 0.022 179.2)", "oklch(84% 0.022 179.2)", "oklch(95% 0.022 179.2)"]
+      },
+      "task-symbol": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1799 290.7)", "oklch(26% 0.1799 290.7)", "oklch(38% 0.1799 290.7)", "oklch(49% 0.1799 290.7)", "oklch(61% 0.1799 290.7)", "oklch(72% 0.1799 290.7)", "oklch(84% 0.1799 290.7)", "oklch(95% 0.1799 290.7)"]
+      },
+      "task": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1981 286.3)", "oklch(26% 0.1981 286.3)", "oklch(38% 0.1981 286.3)", "oklch(49% 0.1981 286.3)", "oklch(61% 0.1981 286.3)", "oklch(72% 0.1981 286.3)", "oklch(84% 0.1981 286.3)", "oklch(95% 0.1981 286.3)"]
+      },
+      "task-wash": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.0272 297.3)", "oklch(26% 0.0272 297.3)", "oklch(38% 0.0272 297.3)", "oklch(49% 0.0272 297.3)", "oklch(61% 0.0272 297.3)", "oklch(72% 0.0272 297.3)", "oklch(84% 0.0272 297.3)", "oklch(95% 0.0272 297.3)"]
+      },
+      "night": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0506 282.7)", "oklch(26% 0.0506 282.7)", "oklch(38% 0.0506 282.7)", "oklch(49% 0.0506 282.7)", "oklch(61% 0.0506 282.7)", "oklch(72% 0.0506 282.7)", "oklch(84% 0.0506 282.7)", "oklch(95% 0.0506 282.7)"]
+      },
+      "canvas": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0081 278.6)", "oklch(26% 0.0081 278.6)", "oklch(38% 0.0081 278.6)", "oklch(49% 0.0081 278.6)", "oklch(61% 0.0081 278.6)", "oklch(72% 0.0081 278.6)", "oklch(84% 0.0081 278.6)", "oklch(95% 0.0081 278.6)"]
+      },
+      "nav-current": {
+        "role": "neutral",
+        "tonalRamp": ["oklch(15% 0.0588 288.3)", "oklch(26% 0.0588 288.3)", "oklch(38% 0.0588 288.3)", "oklch(49% 0.0588 288.3)", "oklch(61% 0.0588 288.3)", "oklch(72% 0.0588 288.3)", "oklch(84% 0.0588 288.3)", "oklch(95% 0.0588 288.3)"]
+      },
+      "focus-light": {
+        "role": "primary",
+        "tonalRamp": ["oklch(15% 0.0577 293.9)", "oklch(26% 0.0577 293.9)", "oklch(38% 0.0577 293.9)", "oklch(49% 0.0577 293.9)", "oklch(61% 0.0577 293.9)", "oklch(72% 0.0577 293.9)", "oklch(84% 0.0577 293.9)", "oklch(95% 0.0577 293.9)"]
+      },
+      "phase-violet": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.2235 286.9)", "oklch(26% 0.2235 286.9)", "oklch(38% 0.2235 286.9)", "oklch(49% 0.2235 286.9)", "oklch(61% 0.2235 286.9)", "oklch(72% 0.2235 286.9)", "oklch(84% 0.2235 286.9)", "oklch(95% 0.2235 286.9)"]
+      },
+      "phase-azure": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1938 261.3)", "oklch(26% 0.1938 261.3)", "oklch(38% 0.1938 261.3)", "oklch(49% 0.1938 261.3)", "oklch(61% 0.1938 261.3)", "oklch(72% 0.1938 261.3)", "oklch(84% 0.1938 261.3)", "oklch(95% 0.1938 261.3)"]
+      },
+      "phase-jade": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.1001 183.2)", "oklch(26% 0.1001 183.2)", "oklch(38% 0.1001 183.2)", "oklch(49% 0.1001 183.2)", "oklch(61% 0.1001 183.2)", "oklch(72% 0.1001 183.2)", "oklch(84% 0.1001 183.2)", "oklch(95% 0.1001 183.2)"]
+      },
+      "phase-orange": {
+        "role": "secondary",
+        "tonalRamp": ["oklch(15% 0.162 54.3)", "oklch(26% 0.162 54.3)", "oklch(38% 0.162 54.3)", "oklch(49% 0.162 54.3)", "oklch(61% 0.162 54.3)", "oklch(72% 0.162 54.3)", "oklch(84% 0.162 54.3)", "oklch(95% 0.162 54.3)"]
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu",
+        "value": "0 8px 30px #18214420",
+        "purpose": "Anchored menus and filters."
+      },
+      {
+        "name": "dialog",
+        "value": "0 20px 70px #16193835",
+        "purpose": "Editing and confirmation."
+      },
+      {
+        "name": "toast",
+        "value": "0 6px 22px #121a4024",
+        "purpose": "Saved change."
+      },
+      {
+        "name": "selected-row",
+        "value": "0 3px 7px -3px #4d2dcd65",
+        "purpose": "Selected tree row."
+      },
+      {
+        "name": "overview",
+        "value": "0 2px 7px -3px #28284f1c, 0 8px 28px -20px #5036ae29",
+        "purpose": "Illustrated scope and selector."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button",
+        "value": "150ms ease",
+        "purpose": "Button color and shadow."
+      },
+      {
+        "name": "tree",
+        "value": "160ms ease",
+        "purpose": "Rotate the expansion arrow."
+      },
+      {
+        "name": "dialog",
+        "value": "190ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Fade in and rise 7px."
+      },
+      {
+        "name": "scope-scene",
+        "value": "420ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Fade and raise the new illustration."
+      },
+      {
+        "name": "phase-icon",
+        "value": "190ms cubic-bezier(.2,.75,.23,1)",
+        "purpose": "Lift the icon 2px on hover."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-nav",
+        "value": "1270px"
+      },
+      {
+        "name": "rail",
+        "value": "1130px"
+      },
+      {
+        "name": "drawer",
+        "value": "960px"
+      },
+      {
+        "name": "two-row-nav",
+        "value": "760px"
+      },
+      {
+        "name": "stacked",
+        "value": "680px"
+      },
+      {
+        "name": "plan-controls-container",
+        "value": "710px"
+      },
+      {
+        "name": "phase-grid-container",
+        "value": "675px"
+      },
+      {
+        "name": "scene-container",
+        "value": "570px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Add requirement.",
+      "html": "<button class=\"ds-button-primary\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14M12 5v14\"/></svg>Add requirement</button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 15px;border-radius:10px;font:565 .85rem 'Inter Variable','Segoe UI',sans-serif;letter-spacing:-.01em;cursor:pointer;color:white;background:linear-gradient(135deg,#7551f4,#5838db);border:1px solid #5941dd;box-shadow:inset 0 1px #ffffff26,0 3px 7px -2px #4822c755;transition:background-color .15s}.ds-button-primary:hover{background:linear-gradient(135deg,#6541e9,#4726c7)}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}.ds-button-primary:focus-visible{outline:2px solid #7861eb;outline-offset:2px}.ds-button-primary:active{filter:brightness(.94)}"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Cancel.",
+      "html": "<button class=\"ds-button-outline\">Cancel</button>",
+      "css": ".ds-button-outline{display:inline-flex;align-items:center;gap:8px;min-height:41px;padding:0 16px;border-radius:9px;font:560 .875rem 'Inter Variable','Segoe UI',sans-serif;letter-spacing:-.01em;cursor:pointer;color:#393e58;background:white;border:1px solid #dcdfea;box-shadow:0 1px 2px #1723440a;transition:background-color .15s}.ds-button-outline:hover{background:#fafbfe;border-color:#b5bed0}@media(prefers-reduced-motion:reduce){.ds-button-outline{transition:none}}.ds-button-outline:focus-visible{outline:2px solid #7861eb;outline-offset:2px}.ds-button-outline:active{filter:brightness(.94)}"
+    },
+    {
+      "name": "Destructive action",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Remove requirement.",
+      "html": "<button class=\"ds-button-danger\">Remove requirement</button>",
+      "css": ".ds-button-danger{display:inline-flex;align-items:center;gap:8px;min-height:41px;padding:0 16px;border-radius:9px;font:560 .875rem 'Inter Variable','Segoe UI',sans-serif;letter-spacing:-.01em;cursor:pointer;color:white;background:var(--danger,#ba343c);border:1px solid var(--danger,#ba343c);box-shadow:0 1px 2px #1723440a;transition:background-color .15s}.ds-button-danger:hover{background:#a52633}@media(prefers-reduced-motion:reduce){.ds-button-danger{transition:none}}.ds-button-danger:focus-visible{outline:2px solid #7861eb;outline-offset:2px}.ds-button-danger:active{filter:brightness(.94)}"
+    },
+    {
+      "name": "Curriculum name",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Use for a single text value.",
+      "html": "<input aria-label=\"Curriculum name\" class=\"ds-field\" placeholder=\"e.g. Working at Heights\">",
+      "css": ".ds-field{font:430 .875rem/1.5 'Inter Variable','Segoe UI',sans-serif;color:var(--ink,#191934);background:white;caret-color:var(--action,#5636d7);padding:9px 11px;border:1px solid #d3d9e4;border-radius:8px}.ds-field::placeholder{color:#707a90}.ds-field:focus-visible{outline:2px solid #7861eb;outline-offset:2px}"
+    },
+    {
+      "name": "Selected area",
+      "kind": "nav",
+      "refersTo": "node-current",
+      "description": "The active row in the organization tree.",
+      "html": "<button class=\"ds-node-current\" aria-current=\"true\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"8\" height=\"8\" x=\"2\" y=\"2\" rx=\"1\"/><rect width=\"8\" height=\"8\" x=\"2\" y=\"14\" rx=\"1\"/><rect width=\"8\" height=\"8\" x=\"14\" y=\"2\" rx=\"1\"/><rect width=\"8\" height=\"8\" x=\"14\" y=\"14\" rx=\"1\"/></svg>Warehouse</button>",
+      "css": ".ds-node-current{display:flex;align-items:center;width:100%;gap:9px;padding:6px 6px 6px 67px;min-height:41px;border:none;border-radius:9px;background:linear-gradient(108deg,#5937dc,#7552ed);color:white;box-shadow:0 3px 7px -3px #4d2dcd65;font:625 .865rem/1.42 'Inter Variable','Segoe UI',sans-serif;letter-spacing:-.012em;cursor:pointer}.ds-node-current:hover{background:linear-gradient(108deg,#5937dc,#7552ed)}.ds-node-current:focus-visible{outline:2px solid white;outline-offset:-4px}.ds-node-current:active{filter:brightness(.94)}"
+    },
+    {
+      "name": "Inherited area",
+      "kind": "chip",
+      "refersTo": "source-area",
+      "description": "Go to the area that assigned a requirement.",
+      "html": "<button class=\"ds-source-area\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect width=\"8\" height=\"8\" x=\"2\" y=\"2\" rx=\"1\"/><rect width=\"8\" height=\"8\" x=\"2\" y=\"14\" rx=\"1\"/><rect width=\"8\" height=\"8\" x=\"14\" y=\"2\" rx=\"1\"/><rect width=\"8\" height=\"8\" x=\"14\" y=\"14\" rx=\"1\"/></svg>Warehouse</button>",
+      "css": ".ds-source-area{display:inline-flex;align-items:center;gap:6px;border:0;padding:4px 9px;border-radius:6px;background:#e3f7f2;color:#087867;font:560 .76rem/1.5 'Inter Variable','Segoe UI',sans-serif;cursor:pointer}.ds-source-area:hover{box-shadow:0 0 0 1px #c1c9d9}.ds-source-area:focus-visible{outline:2px solid #7861eb;outline-offset:2px}.ds-source-area:active{filter:brightness(.94)}"
+    },
+    {
+      "name": "Phase heading",
+      "kind": "custom",
+      "refersTo": "phase-bar",
+      "description": "Group curricula by onboarding phase.",
+      "html": "<button class=\"ds-phase-bar\" aria-expanded=\"true\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg><span>Phase 1</span>Orientation</button>",
+      "css": ".ds-phase-bar{display:flex;align-items:center;gap:10px;min-height:45px;width:100%;padding:0 var(--pad,24px);border:none;background:color-mix(in srgb,#f4f1ff 79%,white);color:#2b3349;font:645 .8625rem 'Inter Variable','Segoe UI',sans-serif;cursor:pointer}.ds-phase-bar span{padding-right:11px;border-right:1px solid color-mix(in srgb,#6842df 24%,white);font:605 .8rem 'Inter Variable','Segoe UI',sans-serif;color:#5632c7}.ds-phase-bar svg{color:#5632c7;stroke-width:2.2}.ds-phase-bar:focus-visible{outline:2px solid #7861eb;outline-offset:2px}.ds-phase-bar:active{filter:brightness(.94)}.ds-phase-bar:hover{color:#5632c7}"
+    },
+    {
+      "name": "Scope and phases",
+      "kind": "card",
+      "refersTo": "scope-overview",
+      "description": "Keep the scene to the right of scope details.",
+      "html": "<section class=\"ds-scope\"><h2>Forklift Operation</h2><div>4 phases · 9 curricula · 22 trainings · 8h 45m total</div></section>",
+      "css": ".ds-scope{border-radius:18px 18px 0 0;padding:25px 30px;background:radial-gradient(ellipse 36% 150% at 79% 58%,#8255ffcc,transparent 92%),radial-gradient(ellipse 60% 135% at 58% 115%,#5636d0bf,transparent),linear-gradient(107deg,#201e48 4%,#322579 60%,#271b63);color:#e3e2ff;font:.84rem 'Inter Variable','Segoe UI',sans-serif}.ds-scope h2{margin:0 0 22px;color:white;font:695 2.1rem/1.2 'Inter Variable','Segoe UI',sans-serif;letter-spacing:-.037em}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "refersTo": "nav-active",
+      "description": "Active destination and Quick find.",
+      "html": "<div class=\"ds-nav\"><button aria-current=\"page\">Requirements</button><button><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/></svg>Quick find <kbd>Ctrl K</kbd></button></div>",
+      "css": ".ds-nav{background:var(--night,#14132d);display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:14px}.ds-nav button{cursor:pointer;display:flex;align-items:center;gap:9px;color:#c5c4da;background:#ffffff0a;border:1px solid #ffffff25;border-radius:9px;min-height:35px;padding:0 11px;font:.815rem 'Inter Variable','Segoe UI',sans-serif}.ds-nav button:hover{background:#ffffff20;color:white}.ds-nav button[aria-current]{background:#373355;color:white;font:580 .875rem 'Inter Variable','Segoe UI',sans-serif;min-height:39px;padding:0 14px;border-color:#9790de33}.ds-nav button:focus-visible{outline:2px solid #ddd5ff;outline-offset:2px}.ds-nav button:active{filter:brightness(.94)}.ds-nav kbd{font:.68rem 'Inter Variable','Segoe UI',sans-serif;padding:3px 5px;border-radius:4px;background:#ffffff10}"
+    },
+    {
+      "name": "Phase selector",
+      "kind": "button",
+      "refersTo": "phase-selector",
+      "description": "Choose a phase or select it again to show all.",
+      "html": "<button class=\"ds-step\" aria-pressed=\"false\"><span><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.85\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m16.24 7.76-1.8 6.68-6.68 1.8 1.8-6.68z\"/></svg></span><div>Orientation<small>Phase 1 · 2h 30m</small></div></button>",
+      "css": ".ds-step{display:flex;align-items:center;gap:12px;padding:8px 13px;border:none;border-radius:11px;cursor:pointer;text-align:left;min-height:62px;background:white;color:var(--ink,#191934);font:645 .885rem/1.3 'Inter Variable','Segoe UI',sans-serif;letter-spacing:-.019em}.ds-step span{display:grid;place-items:center;width:41px;height:41px;color:white;border-radius:13px;background:linear-gradient(143deg,#9671ff,#6842df 82%);box-shadow:inset 0 1px 1px #ffffff61,0 4px 6px -3px #6842df80}.ds-step small{display:block;margin-top:5px;color:#656a82;font:490 .77rem 'Inter Variable','Segoe UI',sans-serif}.ds-step:hover,.ds-step[aria-pressed=true]{background:#f4f1ff}.ds-step[aria-pressed=true]{box-shadow:inset 0 0 0 1px color-mix(in srgb,#6842df 44%,white)}.ds-step:focus-visible{outline:2px solid #7861eb;outline-offset:2px}.ds-step:active{filter:brightness(.94)}@media(prefers-reduced-motion:no-preference){.ds-step span{transition:transform 190ms cubic-bezier(.2,.75,.23,1)}.ds-step:hover span{transform:translateY(-2px) rotate(-5deg)}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Training Register",
+    "overview": "A dark navigation bar frames the organization tree and the training register. Selecting a location updates the illustrated header, breadcrumbs and plan totals.\n\nShow the phase selector when the plan has multiple phases. Each phase carries its color into the register, where each row appears in onboarding order.",
+    "keyCharacteristics": [
+      "A full-height tree with a violet selection",
+      "An isometric scene beside the scope name and totals",
+      "Matching phase colors in the selector, register and editor"
+    ],
+    "rules": [
+      {
+        "name": "The Source Rule",
+        "body": "Pair the level icon with the assigning location’s name. For a direct assignment, use a local label such as “This task.”",
+        "section": "colors"
+      },
+      {
+        "name": "The Phase Rule",
+        "body": "Repeat each phase’s color across views. Always include its name and number.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep the source visible when rows wrap.",
+      "Do keep drag handles visible and offer click and keyboard controls on the same handles."
+    ],
+    "donts": [
+      "Don’t use a curriculum icon’s color to infer who assigned it.",
+      "Don’t mix waived requirements into the active sequence."
+    ]
+  }
+}
